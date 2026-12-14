@@ -1,0 +1,80 @@
+body 
+	{
+		background-color: antiquewhite;
+		font-family: Georgia;
+		color: black;
+		margin: 0;
+	}
+
+	.header
+	{
+		background-color: antiquewhite;
+		padding: 20px;
+		text-align: center;
+	}
+
+	.header h1
+	{
+		color: sienna;
+	}
+
+	.menu 
+	{
+		background-color: burlywood;
+		padding: 15px;
+		text-align: center;
+	}
+	a:hover, a:active
+	{
+		color: whitesmoke;
+		background-color: rosybrown;
+	}
+
+	.menu a 
+	{
+		color: white;
+		text-decoration: none;
+		margin: 15px;
+	}
+
+	.education 
+	{
+		text-align: center;
+		color: saddlebrown;
+		padding: 30px;
+	}
+
+	.education-box
+ 	{
+		background-color: burlywood;
+		font-family: verdana;
+		width: 26%;
+		margin: 10px;
+		display: inline-block;
+		vertical-align: top;
+		border-radius: 15px;
+	}
+
+	.education-box img 
+	{
+		width: 300px;
+		height: 200px;
+	}
+
+	.education-box h2 
+	{
+		color: saddlebrown;
+	}
+
+	.education-box p 
+	{
+		line-height: 1.8;
+	}
+
+	.footer 
+	{
+		background-color: burlywood;
+		text-align: center;
+		font-family: monospace;
+		padding: 15px;
+	}
