@@ -1,0 +1,106 @@
+body 
+	{
+		background-color: antiquewhite;
+		font-family: Georgia;
+		color: black;
+		margin: 0;
+	}
+
+	.header
+	{
+		background-color: antiquewhite;
+		padding: 20px;
+		text-align: center;
+	}
+
+	.header h1
+	{
+		color: sienna;
+	}
+
+	.menu 
+	{
+		background-color: burlywood;
+		color: whitesmoke;
+		padding: 15px;
+		text-align: center;
+	}
+	.menu a:hover, a:active
+	{
+		color: whitesmoke;
+		background-color: rosybrown;
+	}
+
+	.menu a 
+	{
+		color: white;
+		text-decoration: none;
+		margin: 15px;
+	}
+	.social a 
+	{
+		background-color: whitesmoke;
+		color: white;
+		font-family: verdana;
+		text-decoration: none;
+		text-align: center;
+		padding: 10px 20px;
+		border-radius: 20px;
+		display: inline-block;
+	}
+
+	.social a:link, .social a:visited
+	{
+		color: sienna;
+		background-color: navajowhite;
+		text-decoration: none;
+		text-align: center;
+		padding: 15px;
+		display: inline-block;
+		border-radius: 15px;
+	}
+
+	.social a:hover, a:active
+	{
+		color: rosybrown;
+		background-color: white;
+	}
+
+	.contact 
+	{
+    	text-align: center;
+    	padding: 30px;
+	}
+
+	.contact-box 
+	{
+    	background-color: burlywood;
+    	color: saddlebrown;
+    	font-family: verdana;
+    	width: 65%;
+    	padding: 25px;
+    	margin: 20px auto;
+    	border-radius: 15px;
+	}
+
+	.social 
+	{
+    	background-color: peachpuff;
+    	width: 35%;
+    	padding: 15px;
+    	margin: 10px;
+    	display: inline-block;
+    	border-radius: 10px;
+	}
+
+	.social a 
+	{
+    	color: saddlebrown;
+    	text-decoration: none;
+	}
+
+	.social h3 
+	{
+    color:sienna;
+	}
+	
